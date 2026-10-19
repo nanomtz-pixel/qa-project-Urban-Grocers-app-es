@@ -83,8 +83,4 @@ El proyecto permite comprobar de forma automatizada el comportamiento de la API 
 
 La ejecución de las pruebas facilita la detección de errores y ayuda a confirmar que la API cumple con los comportamientos esperados.
 
-# 
-
-# Si alguna prueba falla, revisa el código de respuesta y el mensaje de error para identificar la diferencia entre el resultado obtenido y el esperado.
-
-
+Si alguna prueba falla, revisa el código de respuesta y el mensaje de error para identificar la diferencia entre el resultado obtenido y el esperado.
